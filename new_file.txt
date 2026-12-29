@@ -4,4 +4,8 @@
 #include<tal.h>
 
 ////ffffwdqwfdwf
+<<<<<<< HEAD
 //checking conflict together locally
+=======
+//checking conflict together
+>>>>>>> refs/remotes/origin/spl1_branch
